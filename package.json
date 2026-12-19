@@ -1,8 +1,12 @@
 {
   "name": "rayito-buena-vida",
-  "private": true,
   "version": "0.1.0",
+  "private": true,
+  "description": "Vite + React + react-router-dom + framer-motion. CSS escrito a mano (tokens + CSS Modules).",
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "vite.config.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
