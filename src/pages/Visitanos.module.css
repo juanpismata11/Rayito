@@ -1,5 +1,6 @@
 .page { padding-top: var(--s-5); }
-.grid { display: grid; gap: var(--s-6); padding-bottom: var(--section); }
+.grid { display: grid; gap: var(--s-5); padding-bottom: var(--section); }
+.head { display: grid; gap: var(--s-3); align-content: start; }
 .info { display: grid; gap: var(--s-3); align-content: start; }
 .kicker { font-size: 1.4rem; color: var(--rojo-peltre); rotate: -3deg; justify-self: start; }
 .h1 { font-size: var(--t-2xl); }
@@ -19,7 +20,7 @@
 
 .mapWrap { position: relative; min-width: 0; }
 .mapFrame { border: 2px solid var(--tinta); box-shadow: 6px 6px 0 var(--rojo-peltre); background: var(--crema-2); margin-right: 6px; }
-.mapFrame iframe { display: block; width: 100%; height: 320px; border: 0; }
+.mapFrame iframe { height: 380px; }
 @media (min-width: 960px) { .mapFrame iframe { height: 520px; } }
 .pin { position: absolute; top: -30px; right: 8px; pointer-events: none; animation: girar 40s linear infinite; }
 @keyframes girar { to { transform: rotate(360deg); } }
@@ -31,6 +32,9 @@
 
 @media (min-width: 960px) {
   .page { padding-top: var(--s-7); }
-  .grid { grid-template-columns: 0.9fr 1.1fr; gap: var(--s-8); }
+  .grid { grid-template-columns: 0.9fr 1.1fr; grid-template-areas: 'head map' 'info map'; column-gap: var(--s-8); row-gap: var(--s-3); }
+  .head { grid-area: head; }
+  .info { grid-area: info; }
+  .mapWrap { grid-area: map; align-self: start; }
   .facade { display: block; position: absolute; left: -48px; bottom: -56px; width: 190px; aspect-ratio: 3/4; object-fit: cover; border: 8px solid #fff; rotate: -5deg; box-shadow: var(--shadow-suave); }
 }

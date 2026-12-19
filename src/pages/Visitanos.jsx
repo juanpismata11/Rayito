@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import Page from '../components/Page.jsx'
 import Reveal from '../components/Reveal.jsx'
 import SunMark from '../components/SunMark.jsx'
+import MapEmbed from '../components/MapEmbed.jsx'
 import { IconPin, IconClock, IconWhats, IconInsta, IconCar, IconPaw, IconArrow } from '../components/Icons.jsx'
 import { site, waLink } from '../data/site.js'
 import { FEATURES } from '../config.js'
@@ -16,11 +17,29 @@ export default function Visitanos() {
   return (
     <Page title="Visítanos" className={s.page}>
       <div className={`wrap ${s.grid}`}>
-        <div className={s.info}>
+        <div className={s.head}>
           <p className={`script ${s.kicker}`}>aquí te esperamos</p>
           <h1 className={s.h1}>Av. Panorama <span>1205</span></h1>
           <p className={s.lead}>{site.address.colonia}, {site.address.cp}, {site.address.city} Busca las lamas verdes y el sol rojo.</p>
+        </div>
 
+        <Reveal className={s.mapWrap}>
+          <div className={s.mapFrame}>
+            <MapEmbed
+              title="Mapa: Rayito Buena Vida Café en Av. Panorama 1205, León"
+              src={site.mapsEmbed}
+              label={`${site.address.street}, ${site.address.colonia}, ${site.address.city}`}
+              link={site.mapsLink}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+          <SunMark size={96} className={s.pin} />
+          <img className={s.facade} src={import.meta.env.BASE_URL + 'images/terraza-sombrillas-rojas.jpg'} alt="La entrada de Rayito con sombrillas rojas, mesas verdes y plantas" loading="lazy" />
+        </Reveal>
+
+        <div className={s.info}>
           <div className={s.block}>
             <h2 className={s.h2}><IconClock /> Horario</h2>
             <ul className={s.hours}>
@@ -45,19 +64,6 @@ export default function Visitanos() {
           </div>
         </div>
 
-        <Reveal className={s.mapWrap}>
-          <div className={s.mapFrame}>
-            <iframe
-              title="Mapa: Rayito Buena Vida Café en Av. Panorama 1205, León"
-              src={site.mapsEmbed}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </div>
-          <SunMark size={96} className={s.pin} />
-          <img className={s.facade} src={import.meta.env.BASE_URL + 'images/terraza-sombrillas-rojas.jpg'} alt="La entrada de Rayito con sombrillas rojas, mesas verdes y plantas" loading="lazy" />
-        </Reveal>
       </div>
 
       {FEATURES.pedidos ? (
