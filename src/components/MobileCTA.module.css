@@ -1,0 +1,13 @@
+.dock { position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 40; }
+.cta {
+  display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 0 20px;
+  background: var(--rojo-peltre); color: var(--crema); text-decoration: none;
+  border: 2px solid var(--tinta); border-radius: 999px; box-shadow: var(--shadow-pegado);
+}
+.cta svg { width: 22px; height: 22px; flex: none; }
+.cta b { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-variation-settings: 'wdth' 112; font-size: 0.95rem; }
+.total { font-size: var(--t-sm); opacity: 0.95; margin-left: 4px; }
+.arrow { margin-left: auto; }
+.cta > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 419px) { .extra { display: none; } }
+@media (min-width: 860px) { .dock { display: none; } }

@@ -1,0 +1,44 @@
+/* Pilar 1 · Peltre y azulejo — colores muestreados del lugar */
+:root {
+  --rojo-peltre: #c8202b;
+  --rojo-azulejo: #b3161e;
+  --ladrillo: #8f2c13;
+  --verde-lama: #3f7234;
+  --verde-azulejo: #569264;
+  --verde-botella: #1f4a40;
+  --amarillo-sol: #fed74c;
+  --mostaza: #d9a441;
+  --azul-consejito: #3d5fe0;
+  --crema: #fbf3e4;
+  --crema-2: #f3e7cf;
+  --tinta: #1e1b17;
+  --tinta-suave: #4a443c;
+  --junta: rgba(251, 243, 228, 0.55);
+
+  /* Pilar 2 · Consejito — tipografía */
+  --f-display: 'Anybody', 'Arial Black', sans-serif;
+  --f-body: 'Familjen Grotesk', system-ui, sans-serif;
+  --f-script: 'Nothing You Could Do', cursive;
+
+  --t-xs: 0.8125rem;
+  --t-sm: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --t-xl: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);
+  --t-2xl: clamp(2.4rem, 1.5rem + 4vw, 5rem);
+  --t-3xl: clamp(3rem, 1.6rem + 6.5vw, 7.5rem);
+
+  /* Pilar 3 · Sol de las 8 — ritmo base 8 */
+  --s-1: 8px; --s-2: 16px; --s-3: 24px; --s-4: 32px; --s-5: 40px;
+  --s-6: 56px; --s-7: 72px; --s-8: 96px; --s-9: 128px; --s-10: 160px;
+  --section: clamp(64px, 6vw + 40px, 144px);
+  --maxw: 1280px;
+  --gutter: clamp(20px, 4vw, 48px);
+
+  /* Pilar 4 · Calcomanía */
+  --radius: 4px;
+  --shadow-pegado: 3px 4px 0 rgba(30, 27, 23, 0.85);
+  --shadow-suave: 0 10px 30px -12px rgba(30, 27, 23, 0.35);
+  --ease-sol: cubic-bezier(0.22, 1.2, 0.36, 1);
+  --header-h: 72px;
+}

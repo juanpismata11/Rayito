@@ -1,0 +1,18 @@
+.sticker {
+  position: absolute;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 12px 20px;
+  font-family: var(--f-script);
+  font-size: 1.35rem; line-height: 1.05; text-align: center;
+  border-radius: 999px;
+  border: 5px solid #fff;
+  box-shadow: 0 6px 14px -4px rgba(30,27,23,0.45);
+  user-select: none; -webkit-user-select: none;
+}
+.draggable { cursor: grab; touch-action: none; }
+.morado { background: #5546c4; color: var(--amarillo-sol); }
+.nopal { background: var(--verde-azulejo); color: var(--crema); }
+.melon { background: #f2a65a; color: #5a2a0c; }
+.sol { background: var(--amarillo-sol); color: var(--ladrillo); }
+.rojo { background: var(--rojo-peltre); color: var(--crema); }
+.round { padding: 6px; border-radius: 50%; }

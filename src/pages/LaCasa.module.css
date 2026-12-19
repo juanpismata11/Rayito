@@ -1,0 +1,70 @@
+.h2 { font-size: var(--t-xl); }
+.lead { font-size: var(--t-lg); max-width: 42ch; }
+.hero { display: grid; gap: var(--s-5); padding-block: var(--s-5) var(--section); }
+.heroText { display: grid; gap: var(--s-3); align-content: center; }
+.h1 { font-size: var(--t-2xl); }
+.h1 span { display: block; color: var(--verde-lama); }
+.heroImgs { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+.heroImgs img { width: 100%; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-suave); }
+.hi1 { aspect-ratio: 3/5; }
+.hi2 { aspect-ratio: 2/3; margin-top: 48px; }
+.heroSticker { position: absolute; left: 34%; bottom: -24px; font-size: 1.1rem !important; }
+
+.salon { padding-bottom: var(--section); }
+.salonGrid { display: grid; gap: var(--s-4); }
+.salonBig img, .salonSmall img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
+.salonBig img { aspect-ratio: 5/6; }
+.salonSmall img { aspect-ratio: 4/5; }
+.salonText { display: grid; gap: var(--s-3); align-content: center; }
+.rincones { margin: 0; display: grid; gap: var(--s-3); }
+.rincones div { border-top: 2px solid var(--tinta); padding-top: 10px; }
+.rincones dt { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; color: var(--rojo-peltre); font-variation-settings: 'wdth' 115; }
+.rincones dd { margin: 4px 0 0; }
+
+.pets { padding-block: var(--section); color: var(--crema); }
+.petsGrid { display: grid; gap: var(--s-5); align-items: center; }
+.petPhoto img { width: 100%; max-width: 460px; aspect-ratio: 4/5; object-fit: cover; border: 10px solid var(--crema); rotate: -2deg; box-shadow: 8px 8px 0 var(--verde-botella); }
+.petText { display: grid; gap: var(--s-3); justify-items: start; background: var(--verde-botella); padding: var(--s-4); border-radius: var(--radius); }
+.paw { width: 44px; height: 44px; color: var(--amarillo-sol); }
+
+.ustedes { padding-block: var(--section); }
+.ustHead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; }
+.ustNote { font-size: 1.35rem; color: var(--verde-lama); }
+.wall { list-style: none; padding: 0; margin: var(--s-5) 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+.polaroid { background: #fff; padding: 10px 10px 34px; box-shadow: var(--shadow-suave); rotate: var(--r); transition: rotate 0.3s var(--ease-sol), scale 0.3s var(--ease-sol); }
+.polaroid:hover { rotate: 0deg; scale: 1.03; }
+.polaroid img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.ustCta { margin-top: var(--s-6); display: flex; justify-content: center; }
+
+.tiendita { padding-block: var(--section); background: var(--crema-2); }
+.tiendaGrid { display: grid; gap: var(--s-3); grid-template-columns: 1fr 1fr; }
+.tiendaText { grid-column: 1 / -1; display: grid; gap: var(--s-2); margin-bottom: var(--s-3); }
+.tiendaGrid img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
+.cap { grid-column: 1 / -1; }
+.cap img { aspect-ratio: 4/3; object-position: 50% 40%; }
+.stick img, .merch img { aspect-ratio: 1; }
+.merch img { object-position: 60% 40%; }
+
+.valet { padding-block: var(--section); }
+.valetGrid { display: grid; gap: var(--s-5); align-items: center; }
+.poster img, .poster2 img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-pegado); border: 2px solid var(--tinta); }
+.poster { max-width: 380px; rotate: -2deg; }
+.poster2 { display: none; }
+.valetText { display: grid; gap: var(--s-3); justify-items: start; }
+
+@media (min-width: 860px) {
+  .hero { grid-template-columns: 1fr 1fr; gap: var(--s-8); padding-top: var(--s-7); }
+  .salonGrid { grid-template-columns: 1.2fr 1fr 0.8fr; align-items: end; gap: var(--s-5); }
+  .salonText { align-self: center; }
+  .petsGrid { grid-template-columns: 1fr 1fr; gap: var(--s-8); }
+  .wall { grid-template-columns: repeat(4, 1fr); gap: var(--s-4); }
+  .polaroid:nth-child(even) { translate: 0 32px; }
+  .tiendaGrid { grid-template-columns: 1fr 1.3fr 0.9fr; grid-template-rows: auto auto; gap: var(--s-4); }
+  .tiendaText { grid-column: 1; grid-row: 1 / 3; align-content: center; margin: 0; }
+  .cap { grid-column: 2; grid-row: 1 / 3; }
+  .cap img { aspect-ratio: 4/5; }
+  .stick { grid-column: 3; grid-row: 1; }
+  .merch { grid-column: 3; grid-row: 2; }
+  .valetGrid { grid-template-columns: 0.9fr 1.2fr 0.7fr; gap: var(--s-6); }
+  .poster2 { display: block; rotate: 3deg; }
+}

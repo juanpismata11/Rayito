@@ -1,0 +1,88 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; max-width: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 64px); }
+body {
+  margin: 0;
+  background: var(--crema);
+  color: var(--tinta);
+  font-family: var(--f-body);
+  font-size: var(--t-md);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3, h4 {
+  font-family: var(--f-display);
+  font-weight: 850;
+  font-stretch: 125%;
+  font-variation-settings: 'wdth' 125;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  margin: 0;
+  text-transform: uppercase;
+}
+p { margin: 0; }
+::selection { background: var(--amarillo-sol); color: var(--tinta); }
+
+:focus-visible {
+  outline: 3px solid var(--azul-consejito);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
+
+.script { font-family: var(--f-script); font-weight: 400; text-transform: none; letter-spacing: 0; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.skip {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--tinta); color: var(--crema); padding: 10px 16px; border-radius: var(--radius);
+}
+.skip:focus { top: 12px; }
+
+/* Superficie de azulejo (Pilar 1) */
+.azulejo-rojo, .azulejo-verde {
+  --tile: 64px;
+  background-color: var(--rojo-azulejo);
+  background-image:
+    linear-gradient(var(--junta) 2px, transparent 2px),
+    linear-gradient(90deg, var(--junta) 2px, transparent 2px),
+    radial-gradient(circle at 30% 25%, rgba(255,255,255,0.10), transparent 40%);
+  background-size: var(--tile) var(--tile), var(--tile) var(--tile), var(--tile) var(--tile);
+}
+.azulejo-verde { background-color: var(--verde-azulejo); }
+
+/* Botones */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 52px; padding: 0 26px;
+  font-family: var(--f-display); font-weight: 800; font-size: 0.95rem;
+  font-variation-settings: 'wdth' 115; text-transform: uppercase; letter-spacing: 0.02em;
+  text-decoration: none; border: 2px solid var(--tinta); border-radius: 999px; cursor: pointer;
+  background: var(--rojo-peltre); color: var(--crema);
+  box-shadow: var(--shadow-pegado);
+  transition: transform 0.2s var(--ease-sol), box-shadow 0.2s var(--ease-sol), background 0.2s;
+}
+.btn:hover { transform: translate(-1px, -2px); box-shadow: 5px 7px 0 rgba(30,27,23,0.85); }
+.btn:active { transform: translate(2px, 3px); box-shadow: 0 0 0 rgba(30,27,23,0.85); }
+.btn--ghost { background: var(--crema); color: var(--tinta); }
+.btn--sol { background: var(--amarillo-sol); color: var(--tinta); }
+.btn--verde { background: var(--verde-lama); color: var(--crema); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--f-display); font-weight: 700; font-size: var(--t-xs);
+  font-variation-settings: 'wdth' 100; text-transform: uppercase; letter-spacing: 0.14em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

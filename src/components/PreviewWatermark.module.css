@@ -1,0 +1,18 @@
+.layer {
+  position: fixed; inset: 0; z-index: 2147483000;
+  pointer-events: none; overflow: hidden;
+  user-select: none; -webkit-user-select: none;
+}
+.field {
+  position: absolute; top: 50%; left: 50%;
+  width: 260vmax; height: 260vmax;
+  translate: -50% -50%; rotate: -30deg;
+  display: flex; flex-direction: column; justify-content: center; gap: 72px;
+}
+.row { display: flex; gap: 72px; white-space: nowrap; }
+.row span {
+  font-family: var(--f-display); font-weight: 900; font-variation-settings: 'wdth' 110;
+  font-size: clamp(44px, 6vw, 64px); letter-spacing: 0.08em; line-height: 1;
+  color: rgba(30, 27, 23, 0.11);
+  -webkit-text-stroke: 1px rgba(251, 243, 228, 0.12);
+}
